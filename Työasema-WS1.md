@@ -10,3 +10,5 @@ Levytila | 60 GB
 Verkkokortti | NAT
 
 
+
+
