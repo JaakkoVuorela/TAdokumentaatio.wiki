@@ -9,6 +9,14 @@ Keskusmuisti | 2 GB
 Levytila | 60 GB
 Verkkokortti | NAT
 
+## ShareX
+Destination location:
+     C:\Program Files\ShareX
+
+Additional tasks:
+        Additional shortcuts:
+           Create a desktop shortcut
+               
 
 
 
