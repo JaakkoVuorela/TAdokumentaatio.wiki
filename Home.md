@@ -17,3 +17,6 @@ Intranet-osoitteesta tulevaa tai niihin menevää liikennettä ei saa välittä�
 Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
 
 ![NAT-palvelu](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/Nat-palvelu.png)
+
+| Alkuperäinen lähettäjä | Alkuperäinen lähetysportti | Alkuperäinen vastaanottaja | Alkuperäinen v:ottoportti | Muunnettu lähettäjä | Muunnettu lähettäjän portti | 
+|---|---|---|---|---|---|
