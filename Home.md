@@ -27,6 +27,8 @@ Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneen IP-os
 
 ![UDP-yhteys](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPYhteys.png)
 
+UDP-protokollaa (User Datagram Protocol) käytettäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta. Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukana palvelimelle menee tieto asiakkaan käyttämästä IP-osoitteesta ja porttinumerosta. UDP on ns. yhteydetön protokolla, joissa paketit lähetetään siitä erikseen sopimatta. Pakettien perillemenoa ei myöskään tarkisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (send and pray protocol). Käytetään lähinnä pikkusovellusten kanssa. Esim. DNS-palveu perustuu UDP-protokollaan. Siinä palvelimet käyttävät porttia 53. Portteja on kaiken kaikkiaan 65535 kpl.
+
 ## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
