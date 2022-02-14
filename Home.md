@@ -104,7 +104,8 @@ Yksinkertaistettuna rakenne on seuraava:
 ## UDP-datagrammi
 Lyhyitä ja rutiiniluonteisia sanomia lähetettäessä käytetään UDP-protokollaa.
 
-``` User Datagram Protocol, Src Port: 54298, Dst Port: 53
+```
+ User Datagram Protocol, Src Port: 54298, Dst Port: 53
     Source Port: 54298
     Destination Port: 53
     Length: 42
