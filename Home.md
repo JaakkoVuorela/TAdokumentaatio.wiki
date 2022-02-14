@@ -83,3 +83,9 @@ Ip-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/
 Yksinkertaistettuna rakenne on seuraava:
 
 ![IPDatagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
+
+## UDP-datagrammi
+Lyhyitä ja rutiiniluonteisia sanomia lähetettäessä käytetään UDP-protokollaa.
+
+![UDP-datagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPDatagrammi.png)
+
