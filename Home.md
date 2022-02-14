@@ -60,18 +60,10 @@ Verkkoanalysaattorilla kaapatusta kehyksestä nähdään seuraavat tiedot (WireS
 Frame 84: 55 bytes on wire (440 bits), 55 bytes captured (440 bits) on interface \Device\NPF_{2B2166B1-1FE8-4CBC-8812-7E6EBBBD1687}, id 0
     
     Encapsulation type: Ethernet (1)
-    Arrival Time: Feb 14, 2022 13:18:21.565943000 FLE Standard Time
-    [Time shift for this packet: 0.000000000 seconds]
-    Epoch Time: 1644837501.565943000 seconds
-    [Time delta from previous captured frame: 0.080885000 seconds]
-    [Time delta from previous displayed frame: 0.080885000 seconds]
-    [Time since reference or first frame: 0.596757000 seconds]
-    Frame Number: 84
     Frame Length: 55 bytes (440 bits)
     Capture Length: 55 bytes (440 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
-    [Protocols in frame: eth:ethertype:ip:tcp]
     
 Ethernet II, Src: VMware_0f:7a:0c (00:0c:29:0f:7a:0c), Dst: VMware_a2:fd:5c (00:0c:29:a2:fd:5c)
     Destination: VMware_a2:fd:5c (00:0c:29:a2:fd:5c)
