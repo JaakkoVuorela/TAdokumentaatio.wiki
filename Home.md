@@ -18,7 +18,9 @@ IP-osoitteessa on aina kaksi osaa: verkko-osa (network) ja koneosa (host). Nykyi
 ### Luokattomat osoitteet
 IPv4-osoitteessa on kaiken kaikkiaan 32 bittiä. Maski kertoo, kuinka monta niistä kuuluu verkon osoitteeseen. Esim. 192.168.192.100/24 merkintä kertoo, että osoitteen alusta 24 bittiä on verkkoa ja viimeiset 32 -24 = 8 bittiä kuuluvat koneosaan.
 
-Verkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehdot 1 - 30 bitin välillä ovat mahdollisia. Pienimpään mahdolliseen verkkoon tarvitaan kaksi laitetta, jolloin osoitteita on 4: verkonosoite, 1. kone, 2. kone ja verkon levitysosoite (broadcast). 
+Verkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehdot 1 - 30 bitin välillä ovat mahdollisia. Pienimpään mahdolliseen verkkoon tarvitaan kaksi laitetta, jolloin osoitteita on 4: verkonosoite, 1. kone, 2. kone ja verkon levitysosoite (broadcast). Tällaisia verkkoja käytetään reitittimien välillä. Seuraavassa kuvassa on organisaation ja sen operaattorin välinen valokuituverkko eli ns. linkkiverkko.
+
+![OperaattoriLinkkiverkot](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/OperaattorinLinkkiverkot.png)
 
 ## Osoitteenkääntöpalvelu
 
