@@ -22,6 +22,11 @@ Verkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehd
 
 ![OperaattoriLinkkiverkot](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/OperaattorinLinkkiverkot.png)
 
+# Yhteydet ja portit
+Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. socketin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.
+
+![UDP-yhteys](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPYhteys.png)
+
 ## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
@@ -32,3 +37,4 @@ Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun li
 |---|---|---|---|---|---|
 192.168.196.100 | 5237 | 123.77.1.10 | 80 | 86.88.124.2 | 9000
 192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.88.124.2 | 9001
+
