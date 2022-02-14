@@ -80,12 +80,37 @@ Ethernet II, Src: VMware_0f:7a:0c (00:0c:29:0f:7a:0c), Dst: VMware_a2:fd:5c (00:
 ## IP-datagrammi
 Ip-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/IPv4#Header)
 
+``` Internet Protocol Version 4, Src: 192.168.196.30, Dst: 192.168.196.10
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 62
+    Identification: 0x5270 (21104)
+    Flags: 0x00
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 128
+    Protocol: UDP (17)
+    Header Checksum: 0x0000 [validation disabled]
+    Source Address: 192.168.196.30
+    Destination Address: 192.168.196.10
+```
 Yksinkertaistettuna rakenne on seuraava:
 
 ![IPDatagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
 
 ## UDP-datagrammi
 Lyhyitä ja rutiiniluonteisia sanomia lähetettäessä käytetään UDP-protokollaa.
+
+``` User Datagram Protocol, Src Port: 54298, Dst Port: 53
+    Source Port: 54298
+    Destination Port: 53
+    Length: 42
+    Checksum: 0x09b6 [unverified]
+    UDP payload (34 bytes)
+```
 
 ![UDP-datagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPDatagrammi.png)
 
