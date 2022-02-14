@@ -77,3 +77,8 @@ Ethernet II, Src: VMware_0f:7a:0c (00:0c:29:0f:7a:0c), Dst: VMware_a2:fd:5c (00:
     Type: IPv4 (0x0800)
 ```
 
+## IP-datagrammi
+Ip-paketin täsmällinen kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/IPv4#Header)
+Yksinkertaistettuna rakenne on seuraava:
+
+![IPDatagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
