@@ -23,7 +23,7 @@ Verkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehd
 ![OperaattoriLinkkiverkot](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/OperaattorinLinkkiverkot.png)
 
 # Yhteydet ja portit
-Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. socketin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.
+Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. socketin. Termi tarkoittaa pistotulppaa ja analogia on melko osuva.
 
 ![UDP-yhteys](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPYhteys.png)
 
