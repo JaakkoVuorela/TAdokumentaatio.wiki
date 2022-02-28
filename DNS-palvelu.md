@@ -11,7 +11,7 @@ DNS-palvelu toimii kolmen eri tekniikan sekamuotona.
 
 ![Iteratiivinen kysely](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/juuritaso2.png)
 
-1-7. Kysytään kohteen IP-osoitetta nimen perusteella: `www.ibm.com. mikä on IP-osoite?`
+1. -7. Kysytään kohteen IP-osoitetta nimen perusteella: `www.ibm.com. mikä on IP-osoite?`
 2. Kysy juuresta, palautetaan juuripalvelinten IP-osoitteet (tallennettu palvelimen `root hint`-asetukseen)
 4. Kysy .com-päätteistä vastaavalta nimipalvelimelta, palautetaan niiden IP-osoitelista
 6. Kysy .ibm:n nimipalvelimilta, palautetaan lista ibm:n julkisista nimipalvelimista
