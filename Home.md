@@ -116,3 +116,8 @@ Lyhyitä ja rutiiniluonteisia sanomia lähetettäessä käytetään UDP-protokol
 
 ![UDP-datagrammi](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/UDPDatagrammi.png)
 
+## TCP-segmentti
+
+Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-protokollaa. Siinä on mekanismit yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetaan yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (flow control). Kättely tapahtuu lippujen (flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus [Wikipediasta](https://fi.wikipedia.org/wiki/TCP)
+
+![TCP-segmentti](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/xprotokolla.png)
