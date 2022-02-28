@@ -18,3 +18,10 @@ Kun kone saa ensimmäisen kerran itselleen asetukset, se yrittää uudistaa niit
 ```
 wiresharkista kopioitua tietoa
 ```
+Edellisessä kaappauksessa nähdään, että kaksi eri DHCP-palvelinta on tehnyt tarjouksen (33 ja 36 rivit) ja 192.168.196.129:n tekemästä tarjouksesta on lähetetty tilausvahvistus (ACK rivillä 38).
+
+Seuraavassaa tulosteessa näkyy koneelle tarjotut IP-asetukset:
+
+```
+lisää kopioitua tietoa wiresharkista
+```
