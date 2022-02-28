@@ -17,4 +17,7 @@ DNS-palvelu toimii kolmen eri tekniikan sekamuotona.
 6. Kysy .ibm:n nimipalvelimilta, palautetaan lista ibm:n julkisista nimipalvelimista
 8. Lopullinen vastaus: www.ibm.com + lista sen käyttämistä IP-osotteista
 
+### Rekursiivinen kysely
+
+![Rekursiivinen kysely ](https://github.com/JaakkoVuorela/TAdokumentaatio/blob/main/docs/pictures/rekursiivinen.png)
  
