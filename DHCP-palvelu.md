@@ -10,4 +10,11 @@ Nykyisissä TCP/IP verkoissa työasemat saavat asetuksensa DHCP-palvelimelta.
 
 Palvelin vastaa **DHCP Offer**-viestillä, jonka sisältö on tarjous koneelle sopivista IP-asetuksista. Asiakas ei kuitenkaan saa vielä ottaa asetuksia käyttöön. Tarjouksessa on mukana asetusten käyttöaika (lease time).
 
-Saatuaan tarjouksen DHCP-asiakas pyytää saada ottaa tarjouksen mukaiset asetukset käyttöön **DHCP Request**-viestillä. Palvelin vastaa tähän **DHCP Acknowledgment**-viestillä, jolloin asetukset ovat lopulta käytettävissä. Palvelin voi myös estää niiden käytön lähettämällä **DHCP Not Acknowledged** viestin.
+Saatuaan tarjouksen DHCP-asiakas pyytää saada ottaa tarjouksen mukaiset asetukset käyttöön **DHCP Request**-viestillä. Palvelin vastaa tähän **DHCP Acknowledgment (DHCP ACK)**-viestillä, jolloin asetukset ovat lopulta käytettävissä. Palvelin voi myös estää niiden käytön lähettämällä **DHCP Not Acknowledged (DHCP NAK)** viestin.
+
+## Asetusten uudistaminen
+Kun kone saa ensimmäisen kerran itselleen asetukset, se yrittää uudistaa niitä, kun puolet asetusten voimassaoloajasta (lease time) on kulunut. Tämä tapahtuu lähettämällä **DHCP Request**-viesti uudelleen. Jos saadaan vastaukseksi **DHCP ACK**-viesti, samoja asetuksia voi käyttää edelleen. Jos viesti on **DHCP NAK**, osoitepyyntö aloitetaan alusta (Discovery - Offer - Request - ACK).
+
+```
+wiresharkista kopioitua tietoa
+```
